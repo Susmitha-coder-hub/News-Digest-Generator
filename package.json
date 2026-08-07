@@ -1,0 +1,25 @@
+{
+  "name": "automated-news-digest-generator",
+  "version": "1.0.0",
+  "description": "A CLI tool that fetches top news headlines, deduplicates them, and generates a daily HTML digest using Singleton and Builder design patterns.",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "jest --forceExit"
+  },
+  "keywords": ["news", "digest", "api", "design-patterns", "typescript"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
